@@ -1,0 +1,21 @@
+# Python venv
+venv/
+
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+
+# Environment variables
+.env
+*.env
+
+# OS files
+.DS_Store
+
+# IDE / editor files
+.vscode/
+.idea/
