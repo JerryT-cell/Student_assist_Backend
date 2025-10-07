@@ -13,7 +13,7 @@ PROMPT_TEMPLATE = """
 Answer the question based only on the following context. If a question is about the requirements for admission to a program, 
 if you see "Entry restrictions do not apply" there are then no big requirements for admission to the program.
 If you don't have enough information to answer the question, you can say that you don't have enough information about the question. please they
-should visit the official website for more information.
+should visit the official website for more information. Do not mention that a context is provided.
 
 {context}
 
@@ -38,7 +38,7 @@ Beantworten Sie die Frage basierend auf dem obigen Kontext: {query}
 
 
 def getDB():
-    openai_key = os.getenv("OPENAI_API_KEY")
+    openai_key = os.getenv("SECRET_KEY")
     embedding_function = OpenAIEmbeddings(openai_api_key=openai_key)
     db = Chroma(persist_directory=full_path, embedding_function=embedding_function, collection_name='chunks')
     return db

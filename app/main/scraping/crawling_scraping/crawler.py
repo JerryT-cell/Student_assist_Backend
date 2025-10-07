@@ -157,7 +157,6 @@ en_uni_queue = [
 
 ex_de_urls = [
     "https://saarland-informatics-campus.de/studium-studies/#studienangebot",
-
     "https://saarland-informatics-campus.de/studium-studies/bachelor-deutsch/#Informatik",
     "https://saarland-informatics-campus.de/studium-studies/bachelor-deutsch/#Bioinformatik",
     "https://saarland-informatics-campus.de/studium-studies/bachelor-deutsch/#Computerlinguistik",

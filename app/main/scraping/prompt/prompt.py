@@ -42,10 +42,10 @@ class Prompt:
         Initializes the Prompt class with the collection name.
         :param collection_name: The name of the collection to use for embeddings.
         """
-        open_ai_api_key = os.getenv("OPENAI_API_KEY")
+        open_ai_api_key = os.getenv("SECRET_KEY")
     # Prepare the DB
         self.embedding_function = OpenAIEmbeddings(openai_api_key=open_ai_api_key)
-        self.model = ChatOpenAI( model = "gpt-3.5-turbo",openai_api_key=open_ai_api_key, temperature=0
+        self.model = ChatOpenAI( model = "gpt-5",openai_api_key=open_ai_api_key, temperature=1
                                  )
         if collection_name == 'german':
           self.PROMPT_TEMPLATE = PROMPT_TEMPLATE_de
@@ -56,8 +56,6 @@ class Prompt:
         else :
           self.PROMPT_TEMPLATE = PROMPT_TEMPLATE
           self.db = Chroma(persist_directory=full_path, embedding_function=self.embedding_function, collection_name="chunks")
-
-
 
 
     def query_to_response(self, query):

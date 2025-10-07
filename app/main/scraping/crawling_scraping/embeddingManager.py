@@ -11,7 +11,7 @@ class EmbeddingManager:
         self.persist_directory = persist_directory
         self.vectordb = None
         # Creating an instance of OpenAIEmbeddings
-        openai_key = os.getenv("OPENAI_API_KEY")
+        openai_key = os.getenv("SECRET_KEY")
         self.embedding = OpenAIEmbeddings(openai_api_key=openai_key)
 
     # Method to create and persist embeddings
